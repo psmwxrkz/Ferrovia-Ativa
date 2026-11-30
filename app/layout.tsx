@@ -11,8 +11,8 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Câmeras OCR',
-  description: 'Painel de câmeras OCR ferroviárias e rodoviárias',
+  title: 'Site desativado',
+  description: 'Este site foi desativado. Utilize a extensão de OCR disponibilizada na pasta compartilhada.',
   generator: 'v0.app',
   icons: {
     icon: [
